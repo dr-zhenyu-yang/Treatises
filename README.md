@@ -28,7 +28,7 @@
 </div>
 
 - **Native Experience.** From its interface to every interaction, Treatises follows Apple’s design conventions and feels as natural as the apps that came with your device.
-- **At Home in the System.** Finder, the Files app, iCloud Drive and Quick Look all work just the way you know them.
+- **At Home in the System.** Open any .tex file straight from Finder, the Files app or Mail, and press Space on the Mac to preview it with Quick Look.
 - **TeX Live Built In.** Thousands of packages come with the app, so iPhone, iPad and Mac all compile right on the device, with no separate TeX installation and no cloud service.
 - **Your Work, Always Safe.** Every change is saved automatically and earlier versions are kept, so nothing is lost, even when the same file is edited on more than one device.
 - **Across Your Devices.** Keep projects in iCloud Drive and continue on any device, with the PDF synced along.
@@ -52,8 +52,9 @@
   <img src="assets/en/iPad-07-Preview.png" width="46%" />
   <br/><br/>
   <h3>Mac</h3>
-  <img src="assets/en/Mac-01-Cover.png" width="46%" />
-  <img src="assets/en/Mac-07-Preview.png" width="46%" />
+  <img src="assets/en/Mac-01-Cover.png" width="31%" />
+  <img src="assets/en/Mac-03-System.png" width="31%" />
+  <img src="assets/en/Mac-07-Preview.png" width="31%" />
 </div>
 
 ## What's inside
@@ -80,7 +81,7 @@ Counted from the TeX Live that ships inside the app.
 </div>
 
 1. **Install Treatises** from the App Store on your iPhone, iPad or Mac. TeX Live comes with it: there is nothing else to download or set up.
-2. **Pick a template**, or open a folder of `.tex` files you already have.
+2. **Pick a template**, or open any `.tex` file or folder you already have.
 3. **Write, then compile.** The PDF appears beside the source, or over it on iPhone.
 
 ## What you need
@@ -109,8 +110,11 @@ Wherever you keep them: a project is a plain folder of `.tex` files in Files or 
 **Can I work on the same project on several devices?**
 Yes. Keep the project in iCloud Drive and open it on any of them. The PDF travels with the project, so a project compiled on the Mac shows its PDF on iPhone and iPad straight away.
 
+**Can I open a single `.tex` file?**
+Yes, straight from Finder, the Files app or Mail, like any document. Treatises asks you to choose a folder for it only when you compile.
+
 **Can I open a project from another editor?**
-Yes. Open its folder of `.tex` files. Nothing is converted, so other TeX tools can keep working on it.
+Yes. Open its folder, or just one of its `.tex` files. Nothing is converted, so other TeX tools can keep working on it.
 
 **How much does it cost?**
 Browsing, editing and creating projects are free. Compiling needs a plan: a yearly or monthly subscription, each starting with a free week, or a one-time Lifetime purchase. Each unlocks Treatises on every device signed in to your Apple Account. The App Store shows the price for your region.

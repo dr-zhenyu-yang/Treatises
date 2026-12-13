@@ -28,7 +28,7 @@
 </div>
 
 - **原生体验。** 从界面到操作，Treatises 都遵循苹果的设计规范，用起来与系统自带的应用一样自然。
-- **与系统融为一体。** “访达”、“文件”App、iCloud 云盘与快速查看，都以你熟悉的方式工作。
+- **与系统融为一体。** 在访达、“文件”App 或“邮件”里直接打开任何 .tex 文件；在 Mac 上按空格键，用快速查看即可预览。
 - **内置 TeX Live。** App 自带数千个宏包，无需另装 TeX，iPhone、iPad 和 Mac 都能直接在本机编译，不依赖云端。
 - **文稿安全。** 所有修改都会自动保存并保留历史版本，即使在多台设备上编辑同一文件，内容也不会丢失。
 - **跨设备接续。** 项目存放在 iCloud 云盘中，在任何一台设备上都能接着写，PDF 也随项目同步。
@@ -52,8 +52,9 @@
   <img src="assets/zh-Hans/iPad-07-Preview.png" width="46%" />
   <br/><br/>
   <h3>Mac</h3>
-  <img src="assets/zh-Hans/Mac-01-Cover.png" width="46%" />
-  <img src="assets/zh-Hans/Mac-07-Preview.png" width="46%" />
+  <img src="assets/zh-Hans/Mac-01-Cover.png" width="31%" />
+  <img src="assets/zh-Hans/Mac-03-System.png" width="31%" />
+  <img src="assets/zh-Hans/Mac-07-Preview.png" width="31%" />
 </div>
 
 ## 内置了什么
@@ -80,7 +81,7 @@
 </div>
 
 1. **安装 Treatises**：从 App Store 安装到 iPhone、iPad 或 Mac。TeX Live 随 App 一起装好，不用再下载或设置任何东西。
-2. **选一个模板**，也可以打开已有的 `.tex` 文件夹。
+2. **选一个模板**，也可以打开已有的 `.tex` 文件或文件夹。
 3. **撰写，然后编译。** PDF 会出现在源码旁边；在 iPhone 上则盖在源码上方。
 
 ## 需要什么
@@ -109,8 +110,11 @@ iPhone、iPad 和 Mac 上都能用 pdfLaTeX，Mac 上还能用 XeLaTeX 和 LuaLa
 **同一个项目能在几台设备上接着做吗？**
 能。把项目放在 iCloud 云盘里，在任意一台设备上打开即可。PDF 随项目同步，所以在 Mac 上编译的项目，在 iPhone 和 iPad 上马上就能看到它的 PDF。
 
+**能直接打开单个 `.tex` 文件吗？**
+能。在“访达”、“文件”App 或“邮件”里点开就能编辑，和打开其他文稿一样。只有编译时，Treatises 才会请你为它选一个文件夹。
+
 **能打开其他编辑器里的项目吗？**
-能。直接打开装着 `.tex` 文件的文件夹即可。Treatises 不做任何转换，其他 TeX 工具可以继续使用它。
+能。打开它的文件夹，或者直接打开其中一个 `.tex` 文件都行。Treatises 不做任何转换，其他 TeX 工具可以继续使用它。
 
 **多少钱？**
 浏览、编辑和创建项目免费。编译需要订购方案：按年或按月订阅（都先免费试用一周），或一次性购买终身版。所购方案会在登录你 Apple 账户的所有设备上解锁 Treatises。具体价格以你所在地区 App Store 显示为准。
