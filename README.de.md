@@ -27,12 +27,12 @@
   <img src="assets/de/Features.png" width="100%" alt="Was Treatises kann"/>
 </div>
 
-- **Natives Erlebnis.** Von der Oberfläche bis zu jeder Bedienung folgt Treatises den Gestaltungsregeln von Apple und fühlt sich so natürlich an wie die Apps, die mit deinem Gerät geliefert wurden.
+- **Natives Erlebnis.** Von der Oberfläche bis zu jeder Bedienung folgt Treatises den Gestaltungsregeln von Apple und fühlt sich so natürlich an wie die Apps, die mit deinem Gerät geliefert wurden. Der Dunkelmodus ist dabei, und sechs Editor-Themen gibt es jeweils hell und dunkel.
 - **Eins mit dem System.** Öffne jede .tex-Datei direkt aus dem Finder, der App „Dateien“ oder Mail, und drücke auf dem Mac die Leertaste, um sie in der Übersicht anzusehen.
 - **TeX Live integriert.** Tausende Pakete sind in der App enthalten, sodass iPhone, iPad und Mac direkt auf dem Gerät kompilieren, ohne separate TeX-Installation und ohne Cloud-Dienst.
 - **Deine Arbeit ist sicher.** Jede Änderung wird automatisch gesichert und frühere Versionen bleiben erhalten, sodass nichts verloren geht, auch wenn dieselbe Datei auf mehreren Geräten bearbeitet wird.
 - **Auf all deinen Geräten.** Bewahre Projekte in iCloud Drive auf und schreibe auf jedem Gerät weiter, das PDF wird dabei mit synchronisiert.
-- **Schreiben und Vorschau.** Ein für LaTeX entwickelter Editor arbeitet mit einer PDF-Vorschau daneben, sodass du deinen Text und das gesetzte Ergebnis zugleich im Blick hast.
+- **Schreiben und Vorschau.** Beginne mit einer Vorlage für einen Artikel, eine Abschlussarbeit, Folien oder einen Lebenslauf. Ein für LaTeX entwickelter Editor arbeitet mit der PDF-Vorschau, auf iPad und Mac direkt daneben, sodass du deinen Text und das gesetzte Ergebnis zugleich im Blick hast.
 - **Datenschutz von Grund auf.** Kein Account und keine Datenerfassung. Deine Dokumente bleiben auf deinen eigenen Geräten und in deinem iCloud Drive.
 
 <div align="center">

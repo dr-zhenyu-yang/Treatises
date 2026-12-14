@@ -27,12 +27,12 @@
   <img src="assets/en/Features.png" width="100%" alt="What Treatises does"/>
 </div>
 
-- **Native Experience.** From its interface to every interaction, Treatises follows Apple’s design conventions and feels as natural as the apps that came with your device.
+- **Native Experience.** From its interface to every interaction, Treatises follows Apple’s design conventions and feels as natural as the apps that came with your device. Dark Mode is built in, and six editor themes each come in light and dark.
 - **At Home in the System.** Open any .tex file straight from Finder, the Files app or Mail, and press Space on the Mac to preview it with Quick Look.
 - **TeX Live Built In.** Thousands of packages come with the app, so iPhone, iPad and Mac all compile right on the device, with no separate TeX installation and no cloud service.
 - **Your Work, Always Safe.** Every change is saved automatically and earlier versions are kept, so nothing is lost, even when the same file is edited on more than one device.
 - **Across Your Devices.** Keep projects in iCloud Drive and continue on any device, with the PDF synced along.
-- **Write and Preview.** An editor designed for LaTeX works alongside a side-by-side PDF preview, keeping your writing and the typeset result in view together.
+- **Write and Preview.** Start from a template for a paper, a thesis, slides or a CV. An editor designed for LaTeX works alongside the PDF preview, side by side on iPad and Mac, keeping your writing and the typeset result in view together.
 - **Private by Design.** No account and no data collected. Your documents stay on your own devices and in your iCloud Drive.
 
 <div align="center">
